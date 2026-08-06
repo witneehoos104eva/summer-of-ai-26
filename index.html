@@ -87,12 +87,12 @@
     box-shadow:0 0 18px rgba(34,211,255,0.25) inset;}
   .lang-toggle-wrap{text-align:center;margin:18px auto 0;}
   .lang-switch{display:inline-flex;align-items:center;justify-content:center;height:36px;padding:0;border:none;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;}
-  .ls-track{position:relative;width:76px;height:34px;border-radius:999px;overflow:hidden;border:1px solid var(--line);box-shadow:inset 0 1px 4px rgba(34,211,255,.18),inset 0 -1px 1px rgba(255,255,255,.12);background:linear-gradient(180deg,rgba(28,8,58,.9),rgba(10,1,24,.95));}
+  .ls-track{position:relative;width:76px;height:34px;border-radius:999px;overflow:hidden;border:1px solid var(--line);box-shadow:inset 0 1px 4px rgba(34,211,255,.18),inset 0 -1px 1px rgba(255,255,255,.12);background:linear-gradient(180deg,rgba(28,8,58,.98),rgba(10,1,24,.99));}
   .ls-half{position:absolute;z-index:1;top:50%;width:30px;height:30px;border-radius:50%;overflow:hidden;transform:translateY(-50%);box-shadow:0 1px 2px rgba(0,0,0,.4),inset 0 0 0 1px rgba(255,255,255,.25);}
   .ls-half-en{left:2px;}
   .ls-half-fr{right:2px;}
   .ls-half svg{width:100%;height:100%;display:block;}
-  .ls-knob{position:absolute;z-index:2;top:50%;left:32px;width:42px;height:30px;border-radius:999px;border:1px solid rgba(34,211,255,.45);box-shadow:0 2px 5px rgba(0,0,0,.4),inset 0 1px 1px rgba(255,255,255,.15);transform:translateY(-50%);transition:left .25s cubic-bezier(.4,.1,.2,1);background:linear-gradient(145deg,rgba(196,77,255,.7),rgba(34,211,255,.38));}
+  .ls-knob{position:absolute;z-index:2;top:50%;left:32px;width:42px;height:30px;border-radius:999px;border:1px solid rgba(34,211,255,.65);box-shadow:0 2px 5px rgba(0,0,0,.4),inset 0 1px 1px rgba(255,255,255,.2);transform:translateY(-50%);transition:left .25s cubic-bezier(.4,.1,.2,1);background:linear-gradient(145deg,rgba(196,77,255,.96),rgba(34,211,255,.9));}
   .lang-switch.is-fr .ls-knob{left:2px;}
   .lang-switch:hover .ls-track{border-color:var(--c5);box-shadow:inset 0 1px 4px rgba(0,0,0,.35),0 0 0 1px rgba(34,211,255,.14);}
   .lang-switch:focus-visible{outline:none;}
@@ -255,9 +255,10 @@
         <span class="chev" aria-hidden="true"></span>
       </button>
       <div class="acc-body"><div class="acc-inner">
-        <p data-i18n="m02.p1">I still use Claude on my phone all the time, but for any serious task, like making an app or website, I always use the desktop app.</p>
-        <p data-i18n="m02.p2">Here's the link to download it on your MacBook:</p>
-        <a class="link-btn" data-i18n="m02.button" href="https://claude.com/download" target="_blank" rel="noopener">Download Claude for Mac &rarr;</a>
+        <p data-i18n="m02.p1">I still use Claude and ChatGPT on my phone all the time, but for any serious task, like making an app or website, I always use the desktop app.</p>
+        <p data-i18n="m02.p2">Here's the link to download it onto your computer:</p>
+        <a class="link-btn" data-i18n="m02.button" href="https://claude.com/download" target="_blank" rel="noopener">Download Claude &rarr;</a>
+        <a class="link-btn" data-i18n="m02.button2" href="https://openai.com/codex/get-started/" target="_blank" rel="noopener">download Codex &rarr;</a>
       </div></div>
     </section>
 
@@ -335,7 +336,7 @@
     <section class="acc" style="--i:8">
       <button class="acc-header" aria-expanded="false">
         <span class="num">08</span>
-        <span class="acc-title" data-i18n="m08.title">Claude Code</span>
+        <span class="acc-title" data-i18n="m08.title">Claude Code (or Codex)</span>
         <span class="chev" aria-hidden="true"></span>
       </button>
       <div class="acc-body"><div class="acc-inner">
@@ -354,7 +355,7 @@
         <span class="chev" aria-hidden="true"></span>
       </button>
       <div class="acc-body"><div class="acc-inner">
-        <p data-i18n="m09.p1">These give Claude access to existing apps like Canva or Gmail. What the AI can accomplish on specific tasks with tools is way beyond what it can do on its own, like a person trying to build a house with their bear ass hands, and then getting power tools.</p>
+        <p data-i18n="m09.p1">These give Claude (or Codex) access to existing apps like Canva or Gmail. What the AI can accomplish on specific tasks with tools is way beyond what it can do on its own, like a person trying to build a house with their bear ass hands, and then getting power tools.</p>
         <img src="customize-tab.png" alt="The Customize menu item under the Code tab in the Claude app" data-i18n="media.customize" data-i18n-attr="alt" style="max-width:390px">
         <img src="bear-hands.png" alt="A bear's hands, in reference to the bear ass hands joke" data-i18n="media.bearHands" data-i18n-attr="alt" style="max-width:332px">
         <div class="video-embed">
@@ -471,9 +472,10 @@
     'm01.li6': `Considérez l’IA comme un partenaire plutôt que comme un outil. Beaucoup de gens se sentent mal à l’aise avec l’anthropomorphisation de l’IA, mais il n’y a pas vraiment de meilleure façon de comprendre son fonctionnement et la manière dont nous devons collaborer avec elle. Elle a sa propre perspective et peut enrichir et améliorer vos idées. Il faut en tenir compte pour tirer le meilleur parti de l’IA.`,
     'm01.button': `Ouvrir Promptimus Prime →`,
     'm02.title': `Application de bureau Claude`,
-    'm02.p1': `J’utilise encore Claude sur mon téléphone tout le temps, mais pour toute tâche sérieuse, comme créer une application ou un site web, j’utilise toujours l’application de bureau.`,
-    'm02.p2': `Voici le lien pour la télécharger sur votre MacBook :`,
-    'm02.button': `Télécharger Claude pour Mac →`,
+    'm02.p1': `J’utilise encore Claude et ChatGPT sur mon téléphone tout le temps, mais pour toute tâche sérieuse, comme créer une application ou un site web, j’utilise toujours l’application de bureau.`,
+    'm02.p2': `Voici le lien pour la télécharger sur votre ordinateur :`,
+    'm02.button': `Télécharger Claude →`,
+    'm02.button2': `Télécharger Codex →`,
     'm03.title': `Portfolio de contexte`,
     'm03.p1': `C’est un outil alimenté par l’IA qui vous interviewe et crée 10 fichiers entièrement consacrés à qui vous êtes, à votre travail, à vos préférences, à votre façon de travailler, etc. Vous pouvez ensuite donner ces fichiers à l’IA avec laquelle vous travaillez ; elle s’y référera chaque fois que vous interagirez avec elle. Imaginez la différence entre demander quelque chose à une personne qui vous connaît très bien et le demander à une parfaite inconnue. L’analogie était peut-être évidente. J’aurais dû demander à Claude de l’écrire.`,
     'm03.button': `Ouvrir l’intervieweur →`,
@@ -489,12 +491,12 @@
     'm07.title': `Claude Cowork`,
     'm07.p1': `Une façon plus puissante d’interagir avec Claude. Il peut modifier de manière autonome des fichiers sur votre ordinateur, ou prendre le contrôle de votre souris et de votre clavier pour accomplir des tâches comme le ferait une personne. Il peut aussi effectuer des tâches planifiées, comme créer un briefing quotidien pour vous préparer à la journée.`,
     'm07.p2': `Honnêtement, depuis que je me suis habitué à utiliser Claude Code, je n’ai pas réussi à trouver une bonne raison de réutiliser Cowork.`,
-    'm08.title': `Claude Code`,
+    'm08.title': `Claude Code (ou Codex)`,
     'm08.p1': `C’est probablement ainsi que vous utiliserez l’IA la plupart du temps, ou du moins pour les tâches importantes. Vous n’avez pas besoin de connaître quoi que ce soit au code, et c’est la manière la plus puissante d’interagir avec Claude. Les éléments suivants de cette liste s’utilisent dans Claude Code (même si certains fonctionnent aussi avec Cowork).`,
     'm08.p2': `Le lien ci-dessous vous mènera vers un excellent article sur l’utilisation de Claude Code sans tout le bazar du code.`,
     'm08.button': `Lire l’article sur Claude Code →`,
     'm09.title': `Connecteurs / outils`,
-    'm09.p1': `Ils donnent à Claude accès à des applications existantes comme Canva ou Gmail. Ce que l’IA peut accomplir avec des outils pour des tâches précises dépasse largement ce qu’elle peut faire seule : c’est comme essayer de construire une maison à mains nues, puis découvrir les outils électriques.`,
+    'm09.p1': `Ils donnent à Claude (ou Codex) accès à des applications existantes comme Canva ou Gmail. Ce que l’IA peut accomplir avec des outils pour des tâches précises dépasse largement ce qu’elle peut faire seule : c’est comme essayer de construire une maison à mains nues, puis découvrir les outils électriques.`,
     'm10.title': `Skills`,
     'm10.p1': `C’est un peu comme les outils, car vous utilisez une skill pour vous aider dans une tâche précise, mais les skills ressemblent davantage à un mode d’emploi. Je me suis rendu compte que je donnais presque toujours les mêmes directives de design chaque fois que je créais un site web. J’ai donc créé une skill appelée « spiderverse-design » qui regroupait toutes ces directives. Maintenant, il me suffit de mentionner cette skill dans le prompt.`,
     'm10.p2': `J’ai mis ci-dessous un lien vers « Skill Rabbit », une application que j’ai créée pour vous guider dans la création d’une skill. J’ai aussi ajouté un lien vers « Skills Master Class », un programme rapide et autonome pour vous apprendre les fondamentaux des skills.`,
